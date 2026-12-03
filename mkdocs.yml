@@ -68,5 +68,12 @@ nav:
       - Discrete Mathematics and Graph Theory: mathematics-for-ai/08-discrete-mathematics.md
       - Numerical Methods: mathematics-for-ai/09-numerical-methods.md
       - Advanced AI Mathematics: mathematics-for-ai/10-advanced-ai-mathematics.md
-  - Python for AI: python-for-ai/index.md
+  - Python for AI:
+      - python-for-ai/index.md
+      - Set Up Python and Learn Your First Concepts: python-for-ai/01-first-steps-with-python.md
+      - Chapter 1 — Introduction to Programming: python-for-ai/01-introduction-to-programming.md
+      - Chapter 2 — Introduction to Python: python-for-ai/02-introduction-to-python.md
+      - Chapter 3 — Installing and Setting Up Python: python-for-ai/03-installing-and-setting-up-python.md
+      - Chapter 4 — Your First Python Program: python-for-ai/04-your-first-python-program.md
+      - Chapter 5 — Understanding How Python Works: python-for-ai/05-understanding-how-python-works.md
   - Learning Paths: learning-paths.md

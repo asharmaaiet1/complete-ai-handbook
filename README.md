@@ -6,7 +6,7 @@
 
 A public personal learning project for software developers learning artificial intelligence, machine learning, and AI application engineering.
 
-> **Release status: Initial Public Preview.** This preview provides five beginner-level AI fundamentals lessons, a reference-oriented Mathematics for AI roadmap, and a small documentation site. The remaining technical curriculum, runnable Python and TypeScript examples, and production engineering material are planned; they are not included as completed content.
+> **Release status: Initial Public Preview.** This preview provides five beginner-level AI fundamentals lessons, a reference-oriented Mathematics for AI roadmap, and a nine-stage, 50-chapter Python for AI outline. The Python setup and first-concepts page is in progress; its numbered chapters and other technical curriculum remain planned.
 
 ## Available lessons
 
@@ -28,7 +28,7 @@ The table shows what is available now and what remains planned. A module marked 
 | --- | --- | --- |
 | [00 · AI Fundamentals](docs/start-here/README.md) | AI fundamentals | **Published** · Five Lessons |
 | [01 · Mathematics for AI](docs/mathematics-for-ai/index.md) | A reference-oriented roadmap from algebra foundations to optional advanced AI mathematics | **Available** · Learning Roadmap |
-| [02 · Python for AI](02-python-for-ai/README.md) | Beginner Python, scientific tools, and data exploration | **Available** · Learning Roadmap |
+| [02 · Python for AI](02-python-for-ai/README.md) | Beginner Python, scientific tools, machine learning and AI applications | **Available** · 50-chapter outline; setup page in progress |
 | [03 · Data Engineering](03-data-engineering/README.md) | Data collection, preparation, and pipelines | Planned |
 | [04 · Machine Learning](04-machine-learning/README.md) | Classical ML, training, and evaluation | Planned |
 | [05 · Deep Learning](05-deep-learning/README.md) | Neural networks and deep learning frameworks | Planned |
@@ -55,7 +55,7 @@ See [ROADMAP.md](ROADMAP.md) for release intent and future work.
 
 ## Learning approach
 
-The handbook aims to pair theoretical foundations with practical implementation. Python is intended for mathematics, data science, and machine learning; TypeScript is a first-class language for AI application engineering. The current preview is documentation-only and does not yet contain executable examples.
+The handbook aims to pair theoretical foundations with practical implementation. Python is intended for mathematics, data science, machine learning and model work; TypeScript is a first-class language for AI application engineering. The Python curriculum outlines the path; its setup example is in progress and the 50 numbered chapter lessons are planned.
 
 ## Build the documentation site
 
