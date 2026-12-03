@@ -68,4 +68,4 @@ These topics help explain variational autoencoders, probabilistic generative mod
 
 ---
 
-[← Previous: Numerical Methods and Computational Mathematics](09-numerical-methods.md) · **Next module: Python for AI — Coming soon**
+[← Previous: Numerical Methods and Computational Mathematics](09-numerical-methods.md) · [Next module: Python for AI →](../python-for-ai/index.md)
