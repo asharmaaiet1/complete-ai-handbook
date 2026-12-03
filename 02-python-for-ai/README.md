@@ -1,7 +1,7 @@
-# 02 — Python for AI
+# Python for AI
 
-The [Python for AI learning roadmap](../docs/python-for-ai/index.md) is available. Python lessons, runnable examples, and the practice project are still planned; do not treat the roadmap as a completed course.
+Start with the [Python for AI module page](../docs/python-for-ai/index.md). It brings the beginner introduction and learning roadmap together in one place.
 
-The planned path starts with Python setup and basic programming, then moves through files and notebooks, NumPy, Pandas, charts, testing, and a small data-exploration project. It assumes no previous Python experience.
+The page outlines a path from setting up Python and learning basic programming to exploring a small dataset. It assumes no previous Python experience.
 
-Example scripts and notebooks will be added after their lessons are written and checked. The examples are planned around a small, fictional equipment-sensor dataset and will not require private data or API credentials.
+Python lessons, runnable examples, and the practice project are still planned. The roadmap page describes the intended sequence, original fictional equipment-sensor dataset, and handoff to Data Foundations.
