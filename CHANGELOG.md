@@ -4,6 +4,7 @@ Notable project changes are recorded here.
 
 ## Unreleased
 
+- Expanded the Python for AI roadmap to the approved nine-stage, 50-chapter curriculum; marked numbered chapters as planned and the setup page as in progress.
 - Clarified the Initial Public Preview scope and canonical lesson location.
 - Preserved the five AI fundamentals lessons and added claim-level source links where useful.
 - Added pinned repository checks for links, navigation, YAML, and preview curriculum integrity.

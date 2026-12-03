@@ -19,7 +19,7 @@ The checked items describe files present in the repository. Publication means th
 
 ### Foundations and classical ML
 
-- Python for AI tutorials (learning roadmap available; lessons planned)
+- Python for AI (nine-stage, 50-chapter outline available; setup page in progress; numbered chapters planned)
 - Data engineering and preparation
 - Classical machine learning and evaluation
 - Introductory deep learning

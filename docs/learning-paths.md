@@ -14,7 +14,7 @@ Read the five published lessons in order: [What is AI?](start-here/what-is-ai.md
 
 The [Mathematics for AI roadmap](mathematics-for-ai/index.md) organizes essential and optional topics, explains how they connect to AI, and points to resources for deeper study. It is a reference guide, not a complete mathematics course.
 
-The [Python for AI roadmap](python-for-ai/index.md) outlines a beginner path from Python setup to a small data-exploration project. The tutorials and runnable examples are still planned.
+The [Python for AI roadmap](python-for-ai/index.md) lays out nine stages and 50 chapters, from programming basics through a small Python AI application. The [setup and first-concepts page](python-for-ai/01-first-steps-with-python.md) is in progress and is not a numbered chapter. All 50 numbered chapters are planned; none is complete yet.
 
 ## Planned paths — content not yet available
 
@@ -22,7 +22,7 @@ The following are learning goals for future releases. Their topic lists are not 
 
 ### Foundations for AI developers
 
-Available: [Python for AI learning roadmap](python-for-ai/index.md); Python tutorials are not yet available. Planned next: data preparation → classical machine learning.
+Available: the [Python for AI roadmap](python-for-ai/index.md); its setup page is in progress and numbered chapters remain planned. In the intended path, Python data/scientific chapters 35–40 lead into Data Foundations before the Python ML workflow in chapters 41–44. The separate Machine Learning section covers deeper algorithm theory and evaluation.
 
 **Intended milestone:** build and evaluate a prediction application.
 
